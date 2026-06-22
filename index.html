@@ -1,0 +1,541 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- bootsrap css  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <!-- for icons  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+
+    <!-- custome css  -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <div class="top-header">
+            <div class="container">
+                <div class="top-content">
+                    <div class="top-flex">
+                        <li>
+                            <a href=""><i class="fa-solid fa-envelope"></i>infocodingwing@gmail.com</a>
+                            <a href=""><i class="fa-solid fa-phone"></i>12345 67890</a>
+                        </li>
+                    </div>
+                    <div class="top-social">
+                        <ul>
+                            <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <header class="header-main" id="header-top">
+            <div class="container">
+                <div class="logo"><img src="imag/logo.png" alt=""></div>
+                <div class="head-search">
+                    <form action="">
+                        <input type="text" placeholder="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </form>
+                </div>
+                <div class="header-icons">
+                    <ul>
+                        <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                        <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                        <li class="cart-li">
+                            <a href="javascript:void(0);" id="cart-anchor">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="cart-badge" id="cart-count">0</span>
+                            </a>
+                        </li>
+                        <li><span class="cart-total-display" id="cart-total">$0.00</span></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <nav class="navbar">
+            <div class="container text-center">
+                <ul>
+                    <li><a href="#header-top">Home</a></li>
+                    <li><a href="#shop-sec">Shop</a></li>
+                    <li><a href="#product-sec-target">Products</a></li>
+                    <li><a href="#arrivals-sec">Arriavls</a></li>
+                    <li><a href="#offers-sec">Offers</a></li>
+                    <li><a href="#about-sec">About Us</a></li>
+                    <li><a href="#contact-sec">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="banner-sec" style="background-image: url(imag/header-bg.png);">
+            <div class="container">
+                <div class="header-main-text">
+                    <h5>Exclusive Offer 20/- off</h5>
+                    <h1>A Diffrent Kind of Grocery Store</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus enim laboriosam, eius natus, ut eligendi consequatur id voluptas illo voluptatum ad perferendis sed unde veniam!</p>
+                    <div class="nav-btn mt-4"><a href="#product-sec-target">Shop Now</a></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop-sec" class="item-header-sec py-5">
+            <div class="container">
+                <div class="item-slider text-center">
+                    <div class="items-header">
+                        <img src="imag/icon-food-1.png" alt="">
+                        <h4>Vegatables</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-2.png" alt="">
+                        <h4>Fruits</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-3.png" alt="">
+                        <h4>Breads</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-4.png" alt="">
+                        <h4>Eggs</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-5.png" alt="">
+                        <h4>Sea Foods</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-6.png" alt="">
+                        <h4>Meat</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="imag/icon-food-7.png" alt="">
+                        <h4>Juices</h4>
+                    </div>
+               </div>
+        </section>
+        <section id="product-sec-target" class="product-sec pb-5">
+            <div class="container">
+                <h2 class="title text-center">Top Sell Products</h2>
+                <div class="product-slider mt-5">
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Cucumber</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img-1.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Potato</h5>
+                                <span class="price">$32.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img-2.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Spinach</h5>
+                                <span class="price">$62.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img-3.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Milk</h5>
+                                <span class="price">$12.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img-4.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Cabbage</h5>
+                                <span class="price">$29.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="imag/product-img.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Zuccini</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="offers-sec" class="product-item-sec">
+            <div class="container">
+                <h2 class="title text-center">Fresh Offers</h2>
+                <div class="row mt-5 align-items-center">
+                    <div class="col-lg-4">
+                        <div class="product-timer">
+                            <img src="imag/back-img-2.png" alt="">
+                            <div class="product-time">
+                                <div class="pr-time-text">
+                                    <h4 class="text-white"> Deals of the Week</h4>
+                                </div>
+                                <div class="timer-flex">
+                                    <ul>
+                                        <li>25<span>DAYS</span></li>
+                                        <li>16<span>HRS</span></li>
+                                        <li>20<span>MIN</span></li>
+                                        <li>12<span>SEC</span></li>
+                                    </ul>
+                                </div>
+                                <p class="text-white mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, molestiae!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-8">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Cucumber</h5>
+                                        <span class="price">$22.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img-1.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Potato</h5>
+                                        <span class="price">$32.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img-2.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Spinach</h5>
+                                        <span class="price">$62.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="weekend-sec py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="weekend-main" style="background: url(imag/weekend-3-back.jpg);">
+                            <div class="weekend-text">
+                                <h5>Weekend discount 40%</h5>
+                                <h3>Surprice Mix Bhuja and peas</h3>
+                                <div class="nav-btn mt-4"><a href="#offers-sec">Shop Now</a></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="weekend-main" style="background: url(imag/weekend-2-back.jpg);">
+                            <div class="weekend-text">
+                                <h5>Weekend discount 40%</h5>
+                                <h3>Peanuts Ruffs</h3>
+                                <div class="nav-btn mt-4"><a href="#offers-sec">Shop Now</a></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="arrivals-sec" class="product-sec pb-5">
+            <div class="container">
+                <h2 class="title text-center">Today Arrivals Fresh </h2>
+                <div class="row mt-5">
+                    <div class="col-lg-4">
+                        <div class="product-timer">
+                            <img src="imag/item-time-2.jpg" alt="">
+                            <div class="product-time">
+                                <div class="pr-time-text">
+                                    <h4 class="text-white"> Deals of the Week</h4>
+                                </div>
+                                <div class="timer-flex">
+                                    <ul>
+                                        <li>25<span>DAYS</span></li>
+                                        <li>16<span>HRS</span></li>
+                                        <li>20<span>MIN</span></li>
+                                        <li>12<span>SEC</span></li>
+                                    </ul>
+                                </div>
+                                <p class="text-white mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nihil, molestiae!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="product-slider-2 mt-5">
+                            <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img-6.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Banana</h5>
+                                        <span class="price">$28.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img-1.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Potato</h5>
+                                        <span class="price">$22.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="imag/product-img-2.png" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>spinach</h5>
+                                        <span class="price">$62.00</span>
+                                        <div class="cart-btn"><a href="javascript:void(0);" class="add-to-cart-btn">Add to cart <i class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-sec" class="featured-sec py-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-box"></i>
+                            <p>Everyday Fresh Products</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-truck"></i>
+                            <p>Free Delivery</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-percent"></i>
+                            <p>Best Price Market</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-box"></i>
+                            <p>Safety Delivered</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="blogs-sec" class="bg-sec mt-5">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6"></div>
+                    <div class="col-lg-6">
+                        <div class="bg-text">
+                            <h3>Eat Healthy , Look Young , Feels Good ! </h3>
+                            <imag src="imag/Untitled-1.jpg" alt="">
+                            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consectetur optio nesciunt et? Facere quo animi id totam dignissimos quam dolore eos, harum minus! Voluptatem nemo aspernatur dolorem repellendus quidem, odio dolor illum deserunt harum placeat!</p>
+                            <div class="nav-btn mt-4"><a href="#product-sec-target">Shop Now</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+           
+            <section id="contact-sec" class="py-5" style="background-color: #f9f9f9;">
+                <div class="container">
+                    <h2 class="title text-center mb-5">Contact Us</h2>
+                    <div class="row g-4">
+                        <div class="col-md-5">
+                            <div class="p-4 bg-white rounded shadow-sm h-100">
+                                <h4 class="mb-4" style="color: var(--secondary-color);">Get In Touch</h4>
+                                <p class="mb-3"><i class="fa-solid fa-location-dot me-2" style="color: var(--secondary-color);"></i> 123 Lorem, ipsum, Phnom Penh</p>
+                                <p class="mb-3"><i class="fa-solid fa-phone me-2" style="color: var(--secondary-color);"></i> +855 12345 67890</p>
+                                <p class="mb-3"><i class="fa-solid fa-envelope me-2" style="color: var(--secondary-color);"></i> codingwing@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="col-md-7">
+                            <form class="p-4 bg-white rounded shadow-sm">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="Your Email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                                </div>
+                                <button type="submit" class="btn text-white w-100" style="background-color: var(--secondary-color); border-radius: 30px;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section> 
+        </footer>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="Script.js"></script>
+
+</body>
+</html>
